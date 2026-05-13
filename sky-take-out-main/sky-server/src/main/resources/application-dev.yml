@@ -1,0 +1,30 @@
+sky:
+  # 数据库连接配置（你原有的配置，保持不变）
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: 123456
+  # 【修正后】阿里云OSS配置，放在sky子层级，和datasource同级
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    access-key-id: LLLLLLLLLLLLLLLLLLLLLLLL
+    access-key-secret: LLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+    bucket-name: sky-itcast
+  redis:
+    host: localhost
+    port: 6379
+    password: 123456
+    database: 9
+  wechat:
+    appid: wxbab1f0696d5de663
+    secret: 48a83745fc3525903bbf7c5120a21d41
+    mchid: 1561414331
+    mchSerialNo: 4B3B3DC35414AD50B1B755BAF8DE9CC7CF407606
+    privateKeyFilePath: D:\pay\apiclient_key.pem
+    apiV3Key: CZBK51236435wxpay435434323FFDuv3
+    weChatPayCertFilePath: D:\pay\wechatpay_166D96F876F45C7D07CE98952A96EC980368ACFC.pem
+    notifyUrl: https://aaca7ab.r8.cpolar.top/notify/paySuccess
+    refundNotifyUrl: https://aaca7ab.r8.cpolar.top/notify/refundSuccess
